@@ -33,14 +33,3 @@ export function readRoomInviteCode(href: string): string | null {
 ```
 
 The room engine serializes and restores state and produces player-specific views. The Telegram adapter responds to theme and viewport changes.
-
-## Upwork portfolio copy
-
-**Title** · Hortan | Multiplayer Strategy Game & Telegram Mini App
-
-**Role** · Full-Stack Game Developer
-
-**Description**  
-I built Hortan, a hex-based strategy game for browsers and Telegram Mini Apps. Players can create private rooms, invite friends with a six-digit code, or play solo. I implemented the interactive board, multiplayer room handling, WebSocket updates, and the Telegram integration. The app supports touchscreens and English, Ukrainian, and Russian.
-
-**Skills** · TypeScript · React · Node.js · Web Development · Game Development
